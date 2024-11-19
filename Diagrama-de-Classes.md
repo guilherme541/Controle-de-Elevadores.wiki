@@ -1,3 +1,4 @@
+'''mermaid
 classDiagram
     class SistemaControle {
         -usuarios: List~Usuario~
@@ -53,3 +54,4 @@ classDiagram
 
     SistemaControle "1" -- "*" Usuario
     SistemaControle "1" -- "*" Elevador
+'''
