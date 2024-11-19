@@ -54,7 +54,7 @@
 | Pré-condições | - Sistema deve estar operacional<br>- Sensores de carga funcionando |
 | Pós-Condição | - Status de carga monitorado<br>- Operação do elevador controlada conforme capacidade<br>- Ações registradas em logs auditáveis |
 | Fluxo Principal | 1. Sistema monitora constantemente a carga do elevador<br>2. Sistema detecta peso atual<br>3. Sistema compara com a capacidade máxima<br>4. Se carga excedida:<br>&nbsp;&nbsp;- Sistema emite aviso<br>&nbsp;&nbsp;- Sistema para operação do elevador<br>5. Sistema aguarda regularização da carga<br>6. Sistema registra ocorrência em log |
-| Fluxo Alternativo | 1. Aproximação do limite:<br>&nbsp;&nbsp;1.1. Sistema detecta 90% da capacidade<br>&nbsp;&nbsp;1.2. Sistema emite alerta preventivo |
+| Fluxo Alternativo | Não há |
 | Fluxo de Exceção | 1. Falha no sensor de carga:<br>&nbsp;&nbsp;1.1. Sistema indica erro no sensor<br>&nbsp;&nbsp;1.2. Sistema para operação do elevador<br>&nbsp;&nbsp;1.3. Sistema notifica manutenção |
 
 ### <a name="uc-06"></a>UC-06: Gerenciar Emergências
