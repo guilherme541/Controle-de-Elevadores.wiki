@@ -87,7 +87,7 @@
 | Pré-condições | - Sistema deve estar operacional<br>- Câmera de reconhecimento facial ativa<br>- Elevador em funcionamento normal |
 | Pós-Condição | - Acesso permitido/negado ao andar VIP<br>- Ação registrada em logs auditáveis |
 | Fluxo Principal | 1. Passageiro seleciona andar VIP<br>2. Sistema ativa câmera de reconhecimento facial<br>3. Sistema realiza reconhecimento facial<br>4. Sistema valida autorização<br>5. Sistema libera/nega acesso ao andar<br>6. Sistema registra ação em log |
-| Fluxo Alternativo | 1. Autorização manual:<br>&nbsp;&nbsp;1.1. Sistema não consegue reconhecer face<br>&nbsp;&nbsp;1.2. Sistema solicita autorização da sala de controle |
+| Fluxo Alternativo | Não há |
 | Fluxo de Exceção | 1. Falha no reconhecimento facial:<br>&nbsp;&nbsp;1.1. Sistema exibe mensagem de erro<br>&nbsp;&nbsp;1.2. Sistema permite nova tentativa<br>2. Câmera inoperante:<br>&nbsp;&nbsp;2.1. Sistema notifica falha<br>&nbsp;&nbsp;2.2. Sistema aciona suporte técnico |
 
 ### <a name="uc-09"></a>UC-09: Visualizar Status
