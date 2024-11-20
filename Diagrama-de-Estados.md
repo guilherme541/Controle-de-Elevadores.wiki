@@ -12,3 +12,7 @@
 
 # Classe: Botoeira
 ![botoeira drawio](https://github.com/user-attachments/assets/0677e0ad-edfd-4016-ad39-9e6157f16109)
+
+# Classe: Reconhecimento Facial
+![reconhecimento drawio](https://github.com/user-attachments/assets/1e6973d7-7b58-4671-a0dc-d673048ae577)
+
